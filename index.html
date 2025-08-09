@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mohd Kaish Ali — Frontend Developer</title>
+  <meta name="description" content="Portfolio of Mohd Kaish Ali — Frontend Developer (ReactJS, HTML, CSS, JS)" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="brand">Kaish <span>Dev</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="cta">Contact</a>
+    </nav>
+    <button class="menu-btn" aria-label="menu">☰</button>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero" id="home">
+      <div class="gradient-bg"></div>
+      <div class="hero-inner">
+        <div class="left">
+          <h1 class="name">Hi, I'm <span>Mohd Kaish Ali</span></h1>
+          <p class="role">
+            <span id="typed"></span>
+            <span class="cursor">|</span>
+          </p>
+          <p class="lead">
+            Frontend Developer & Software Engineer — building fast, accessible, and delightful user experiences using ReactJS, Material UI and modern frontend tools.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Work</a>
+            <a class="btn ghost" href="#contact">Hire Me</a>
+          </div>
+
+          <div class="socials">
+            <a href="#" aria-label="github">GitHub</a>
+            <a href="#" aria-label="linkedin">LinkedIn</a>
+            <a href="#" aria-label="naukri">Naukri</a>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="portrait-3d">
+            <div class="glow"></div>
+            <img src="kaish.png" alt="Mohd Kaish Ali" />
+            <div class="frame">
+              <div class="badge">2.6 yrs • Tech Mahindra</div>
+            </div>
+          </div>
+
+          <ul class="floating-skills" aria-hidden="true">
+            <li style="--x:5;--y:-10">React</li>
+            <li style="--x:-6;--y:18">JS</li>
+            <li style="--x:18;--y:6">MUI</li>
+            <li style="--x:-18;--y:-8">HTML</li>
+            <li style="--x:24;--y:22">CSS</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- subtle animated blobs -->
+      <svg class="blobs" viewBox="0 0 800 600" preserveAspectRatio="none" aria-hidden="true">
+        <g opacity="0.16" fill="none" stroke="url(#g1)" stroke-width="120">
+          <path d="M100 300 Q200 50 400 200 T700 300" />
+        </g>
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1">
+            <stop offset="0" stop-color="#ff7a7a"/>
+            <stop offset="1" stop-color="#ffd56b"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <div class="container grid-2">
+        <div class="card glass">
+          <h2>About</h2>
+          <p>
+            I'm a Frontend Developer with 2.6 years of experience building responsive and performant web apps.
+            Currently at <strong>Tech Mahindra</strong> (on-site at Samsung Research Institute, Delhi).
+            I enjoy converting product ideas into user-friendly interfaces and shipping reliable code.
+          </p>
+          <ul class="meta">
+            <li><strong>Location:</strong> Delhi, India</li>
+            <li><strong>Experience:</strong> 2.6 years</li>
+            <li><strong>Education:</strong> B.Tech Computer Science</li>
+          </ul>
+        </div>
+
+        <div class="card stats">
+          <h3>Highlights</h3>
+          <ul>
+            <li>Samsung Spot Award</li>
+            <li>ReactJS Certification — Tech Mahindra</li>
+            <li>Frontend Dev Certification — Tech Mahindra</li>
+          </ul>
+
+          <div class="skill-bars">
+            <label>ReactJS <span>92%</span></label>
+            <div class="bar"><div style="width:92%"></div></div>
+
+            <label>JavaScript <span>88%</span></label>
+            <div class="bar"><div style="width:88%"></div></div>
+
+            <label>CSS / UI <span>90%</span></label>
+            <div class="bar"><div style="width:90%"></div></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal">
+      <h2 class="center">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <div class="icon">JS</div>
+          <h4>JavaScript</h4>
+          <p>ES6+, DOM, Fetch, async</p>
+        </div>
+        <div class="skill-item">
+          <div class="icon">R</div>
+          <h4>ReactJS</h4>
+          <p>Hooks, Context, Router, Performance</p>
+        </div>
+        <div class="skill-item">
+          <div class="icon">M</div>
+          <h4>Material UI</h4>
+          <p>Design systems & components</p>
+        </div>
+        <div class="skill-item">
+          <div class="icon">T</div>
+          <h4>Testing</h4>
+          <p>Cypress, unit testing basics</p>
+        </div>
+        <div class="skill-item">
+          <div class="icon">G</div>
+          <h4>Git</h4>
+          <p>Version control, PR workflows</p>
+        </div>
+        <div class="skill-item">
+          <div class="icon">A</div>
+          <h4>APIs</h4>
+          <p>REST integrations, JSON</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+      <h2 class="center">Selected Projects</h2>
+      <div class="projects-grid">
+        <!-- Project Card -->
+        <article class="project-card">
+          <div class="proj-media" style="background-image: linear-gradient(135deg,#ff9f43,#ff4b2b)"></div>
+          <div class="proj-body">
+            <h3>Device Management Portal</h3>
+            <p>Portal to manage devices, versions and faulty device workflows — used React + MUI + REST APIs.</p>
+            <div class="tags"><span>React</span><span>Material UI</span><span>APIs</span></div>
+            <div class="proj-actions">
+              <a href="#" class="btn small">Live</a>
+              <a href="#" class="btn small ghost">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="proj-media" style="background-image: linear-gradient(135deg,#6b6bff,#b36bff)"></div>
+          <div class="proj-body">
+            <h3>Video Interview Platform</h3>
+            <p>Interview scheduling + candidate response flow with recording and scoring features.</p>
+            <div class="tags"><span>JS</span><span>React</span><span>UX</span></div>
+            <div class="proj-actions">
+              <a href="#" class="btn small">Demo</a>
+              <a href="#" class="btn small ghost">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card placeholder">
+          <div class="proj-media" style="background-image: linear-gradient(135deg,#24c6dc,#514a9d)"></div>
+          <div class="proj-body">
+            <h3>More Projects</h3>
+            <p>Various frontend tasks: responsive features, accessibility fixes, and performance improvements.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>Testing</span></div>
+            <div class="proj-actions">
+              <a href="#" class="btn small">Portfolio</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section reveal">
+      <h2 class="center">Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time>May 2024 — Present</time>
+          <div>
+            <h4>Frontend Developer — Tech Mahindra (Samsung Research Institute)</h4>
+            <p>Working on device management & UX features, integrating APIs and delivering high-quality UIs.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <time>Earlier</time>
+          <div>
+            <h4>Frontend — Globalhunt India Pvt Ltd</h4>
+            <p>Contributed to Video Interview product and Meta Portal project (device management).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <h2 class="center">Contact</h2>
+
+      <div class="container grid-2">
+        <form class="card contact-form" action="mailto:360mohdkaishali.@gmail.com" method="post" enctype="text/plain">
+          <label>Name <input type="text" name="Name" required /></label>
+          <label>Email <input type="email" name="Email" required /></label>
+          <label>Message <textarea name="Message" rows="5" required></textarea></label>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Send Email</button>
+            <a class="btn ghost" href="mailto:360mohdkaishali.@gmail.com">Or mail directly</a>
+          </div>
+        </form>
+
+        <div class="card contact-info">
+          <h3>Let's talk</h3>
+          <p><strong>Email</strong><br>360mohdkaishali.@gmail.com</p>
+          <p><strong>Location</strong><br>Delhi, India</p>
+          <p><strong>Available</strong><br>Open to frontend roles & freelancing</p>
+        </div>
+      </div>
+
+    </section>
+
+    <footer class="footer">
+      <p>© 2025 Mohd Kaish Ali — Built with ❤️</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
